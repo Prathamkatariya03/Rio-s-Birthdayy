@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#ffd9e8">
+<title>For Riooo 💗</title>
+<style>
+:root{--pink:#ffd9e8;--deep:#bd5686;--rose:#f49abd;--ink:#864363;--cream:#fff8fb}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--pink);color:var(--ink);font-family:Georgia,'Times New Roman',serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:5;opacity:.33;background-image:radial-gradient(#fff 1px,transparent 1.5px),radial-gradient(#fff7fb 1px,transparent 1.5px);background-size:47px 47px,83px 83px;background-position:0 0,21px 31px;animation:shimmer 8s linear infinite}
+@keyframes shimmer{0%{background-position:0 0,21px 31px}100%{background-position:94px 94px,-62px -52px}}
+@keyframes float{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-12px) rotate(2deg)}}
+@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.05)}}
+@keyframes pop{0%{transform:scale(.2) rotate(-20deg);opacity:0}70%{transform:scale(1.12) rotate(5deg)}100%{transform:scale(1);opacity:1}}
+@keyframes rise{to{transform:translateY(-115vh) rotate(20deg);opacity:0}}
+@keyframes sway{0%,100%{transform:rotate(-5deg)}50%{transform:rotate(5deg)}}
+@keyframes dance{0%,100%{transform:translateY(0) rotate(-5deg)}25%{transform:translateY(-13px) rotate(4deg)}50%{transform:translateY(0) rotate(7deg)}75%{transform:translateY(-10px) rotate(-4deg)}}
+@keyframes heartFloat{0%{transform:translateY(15px) scale(.7);opacity:0}20%{opacity:1}100%{transform:translateY(-100px) scale(1.2);opacity:0}}
+main{position:relative;z-index:1}
+section{padding:76px 20px;max-width:900px;margin:auto;text-align:center}
+.hero{min-height:100svh;display:flex;flex-direction:column;justify-content:center;align-items:center;padding-top:42px}
+.eyebrow{font:700 11px/1.4 Arial,sans-serif;letter-spacing:3px;text-transform:uppercase;color:#b85d87}
+h1{font-size:clamp(42px,10vw,78px);line-height:.98;margin:15px 0;color:#b94f81;text-shadow:0 3px 0 #fff7fb}
+h2{font-size:clamp(30px,7vw,48px);margin:0 0 12px;color:#b94f81}
+.sub{font-size:17px;line-height:1.6;max-width:540px;margin:0 auto 25px}
+.hero-card{width:min(88vw,430px);background:#fff9fc;padding:13px 13px 22px;border-radius:18px;box-shadow:0 18px 50px #c46b9230;transform:rotate(-1.5deg);position:relative}
+.childhood-wrap{position:relative;overflow:hidden;border-radius:12px}
+.childhood-wrap img{display:block;width:100%;height:auto;max-height:440px;object-fit:cover;object-position:center 32%}
+.photo-caption{font-size:18px;margin:14px 0 0;color:#b75b85}
+.party-hat{position:absolute;z-index:2;top:1.5%;left:48%;width:0;height:0;border-left:25px solid transparent;border-right:25px solid transparent;border-bottom:65px solid #ff8fba;transform:translateX(-50%) rotate(8deg);filter:drop-shadow(0 3px 2px #a84e7b55)}
+.party-hat:after{content:"";position:absolute;width:9px;height:9px;border-radius:50%;background:#ffe9a8;top:58px;left:-4px}
+.hat-star{position:absolute;top:10px;left:-7px;color:#fff;font:20px Arial}
+.cake-stage{position:relative;margin:-12px auto 0;z-index:3;width:170px;height:132px;cursor:pointer;filter:drop-shadow(0 9px 7px #b75b8540);-webkit-tap-highlight-color:transparent}
+.cake{position:absolute;inset:0;transition:transform .65s cubic-bezier(.2,.8,.2,1)}
+.cake-base{position:absolute;bottom:10px;left:20px;width:130px;height:65px;background:linear-gradient(#ffb6d0 0 18%,#fff0f6 18% 78%,#f58eb7 78%);border-radius:12px 12px 18px 18px;border-bottom:8px solid #e77ba8}
+.cake-top{position:absolute;bottom:65px;left:20px;width:130px;height:26px;border-radius:50%;background:#fff2f7;border:3px solid #f7a5c4}
+.drip{position:absolute;bottom:52px;left:42px;width:15px;height:22px;border-radius:0 0 10px 10px;background:#fff2f7;box-shadow:28px 4px #fff2f7,57px -1px #fff2f7}
+.candle{position:absolute;bottom:89px;left:81px;width:8px;height:28px;border-radius:3px;background:repeating-linear-gradient(45deg,#fff 0 5px,#f28bb5 5px 9px)}
+.flame{position:absolute;bottom:116px;left:79px;width:12px;height:17px;background:#ffd76f;border-radius:70% 30% 65% 35%;transform:rotate(45deg);box-shadow:0 0 18px #ffcf61;animation:pulse .7s infinite}
+.cake-hint{font:700 11px Arial,sans-serif;letter-spacing:1.5px;color:#b75b85;margin-top:-3px}
+.cut .cake-left{transform:translateX(-22px) rotate(-13deg)}.cut .cake-right{transform:translateX(22px) rotate(13deg)}
+.cake-left,.cake-right{position:absolute;inset:0;transition:transform .75s cubic-bezier(.2,.8,.2,1)}
+.cake-left{clip-path:inset(0 50% 0 0)}.cake-right{clip-path:inset(0 0 0 50%)}
+#birthdayReveal{display:none;margin:20px auto 0;animation:pop .6s both}
+#birthdayReveal.show{display:block}
+#birthdayReveal strong{font-size:clamp(25px,6vw,39px);color:#b84980}
+.scroll-note{margin-top:35px;font:12px Arial,sans-serif;letter-spacing:2px;color:#b75b85}
+.down{display:block;font-size:25px;animation:float 2s infinite}
+.pill{display:inline-block;padding:10px 17px;border-radius:999px;background:#fff8fb;color:#b75b85;font:700 11px Arial,sans-serif;letter-spacing:1.5px}
+.section-card{background:#fff8fbcc;border:1px solid #fff;border-radius:25px;padding:26px 20px;box-shadow:0 12px 35px #c46b921c}
+.section-two{padding-top:35px}
+.unc{font-size:clamp(28px,7vw,45px);line-height:1.15;color:#b94f81;margin:10px 0 20px}
+.gallery{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:22px}
+.gallery figure{margin:0;background:white;padding:8px 8px 17px;border-radius:12px;box-shadow:0 8px 20px #a84e7b20}
+.gallery img{width:100%;height:230px;object-fit:cover;border-radius:8px}
+.gallery figure:first-child{transform:rotate(-2deg)}.gallery figure:last-child{transform:rotate(2deg)}
+.gallery figcaption{font-size:14px;margin-top:9px}
+.miss{font-size:clamp(21px,5vw,29px);line-height:1.5;margin:12px auto 0;max-width:650px}
+.envelope{font-size:55px;display:block;animation:float 3s infinite}
+.gift{font-size:70px;display:block;animation:float 2.5s infinite}
+.gift-button,.primary{border:0;background:#bd5686;color:white;padding:15px 24px;border-radius:999px;font:700 13px Arial,sans-serif;letter-spacing:1px;box-shadow:0 8px 20px #bd56864a;cursor:pointer}
+.gift-button:active,.primary:active{transform:scale(.97)}
+.gift-note{display:none;margin:18px auto 0;font-size:20px;line-height:1.5;max-width:520px}
+.gift-note.show{display:block;animation:pop .5s both}
+.final-portal{padding-bottom:100px}
+.final-link{display:inline-flex;align-items:center;gap:10px;background:#fff9fc;color:#b94f81;border:2px dashed #e99abc;border-radius:999px;padding:17px 25px;font:700 14px Arial,sans-serif;text-decoration:none;box-shadow:0 8px 25px #bd568622;animation:pulse 2s infinite}
+footer{font-size:12px;opacity:.75;padding:15px}
+.confetti{position:fixed;z-index:20;top:-20px;width:9px;height:14px;pointer-events:none;animation:rise 3.5s linear forwards}
+.heart{position:fixed;z-index:8;bottom:10px;pointer-events:none;animation:heartFloat 3s ease-out forwards}
+#anniversary{display:none;min-height:100svh;position:relative;overflow:hidden;padding:55px 16px 80px;background:radial-gradient(circle at 50% 25%,#ffeef5,#ffd6e7 55%,#f9bfd7);text-align:center}
+#anniversary.active{display:block;animation:pop .65s both}
+.anniv-inner{max-width:760px;margin:auto;position:relative;z-index:2}
+.anniv-title{font-size:clamp(38px,9vw,70px);line-height:1.02;margin:20px 0;color:#b94f81;text-shadow:0 3px white}
+.anniv-sub{font-size:17px;line-height:1.6}
+.dance-floor{height:330px;max-width:560px;margin:35px auto 20px;position:relative;border-radius:30px;background:linear-gradient(180deg,#fff7fb99,#f8b5d399);border:1px solid #fff;overflow:hidden}
+.dance-floor:before{content:"";position:absolute;bottom:30px;left:8%;right:8%;height:35px;border-radius:50%;background:#c66a9560;filter:blur(9px)}
+.dancer{position:absolute;bottom:55px;width:145px;height:225px;animation:dance 1.1s ease-in-out infinite}
+.dancer.left{left:8%;animation-delay:-.25s}.dancer.right{right:8%;animation-delay:-.65s}
+.dancer img{position:absolute;top:0;left:50%;transform:translateX(-50%);width:82px;height:82px;border-radius:50%;object-fit:cover;border:5px solid white;box-shadow:0 5px 18px #a94f7b44}
+.stick-body{position:absolute;top:77px;left:50%;width:6px;height:85px;background:#70445e;border-radius:8px;transform:translateX(-50%)}
+.stick-body:before{content:"";position:absolute;top:12px;left:-36px;width:78px;height:6px;background:#70445e;border-radius:9px;transform:rotate(-17deg)}
+.arm{position:absolute;top:93px;width:53px;height:6px;background:#70445e;border-radius:9px}
+.arm.one{left:20px;transform:rotate(-42deg)}.arm.two{right:17px;transform:rotate(35deg)}
+.leg{position:absolute;top:153px;width:65px;height:6px;background:#70445e;border-radius:9px}
+.leg.one{left:17px;transform:rotate(48deg)}.leg.two{right:17px;transform:rotate(-45deg)}
+.dancer.right .stick-body:before{transform:rotate(17deg)}
+.dancer.right .arm.one{transform:rotate(-35deg)}.dancer.right .arm.two{transform:rotate(42deg)}
+.dancer.right .leg.one{transform:rotate(45deg)}.dancer.right .leg.two{transform:rotate(-48deg)}
+.dance-heart{position:absolute;font-size:24px;animation:float 2s infinite}
+.dance-heart.h1{top:35px;left:25%}.dance-heart.h2{top:80px;right:23%;animation-delay:.5s}.dance-heart.h3{top:15px;left:55%;animation-delay:1s}
+.anniv-message{background:#fff9fc;border-radius:22px;padding:22px;margin:25px auto;max-width:550px;font-size:22px;line-height:1.5;box-shadow:0 10px 30px #bd568622}
+.back{background:transparent;border:1px solid #bd5686;color:#a64c78;padding:12px 18px;border-radius:999px;font:700 12px Arial,sans-serif;cursor:pointer}
+@media(max-width:480px){section{padding:62px 17px}.hero{padding-top:30px}.gallery img{height:185px}.dance-floor{height:300px}.dancer{transform:scale(.86);transform-origin:bottom center}.dancer.left{left:0}.dancer.right{right:0}.childhood-wrap img{max-height:390px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<main id="birthdayPage">
+  <section class="hero" id="top">
+    <div class="eyebrow">A tiny celebration for my favourite person</div>
+    <h1>Happy 20th,<br>Rioooo! 🎀</h1>
+    <p class="sub">The world got a little more adorable 20 years ago… and look at this tiny cutie now. 🥹</p>
+    <div class="hero-card">
+      <div class="childhood-wrap">
+        <img src="assets/rio-childhood.webp" alt="Rio as a little child">
+        <div class="party-hat"><span class="hat-star">✦</span></div>
+      </div>
+      <div class="photo-caption">Our birthday girl, then & now 💗</div>
+    </div>
+    <div class="cake-stage" id="cakeStage" role="button" tabindex="0" aria-label="Tap to cut the birthday cake">
+      <div class="cake cake-left">
+        <div class="cake-base"></div><div class="cake-top"></div><div class="drip"></div><div class="candle"></div><div class="flame"></div>
+      </div>
+      <div class="cake cake-right">
+        <div class="cake-base"></div><div class="cake-top"></div><div class="drip"></div><div class="candle"></div><div class="flame"></div>
+      </div>
+    </div>
+    <div class="cake-hint" id="cakeHint">TAP THE CAKE TO CUT IT ✨</div>
+    <div id="birthdayReveal"><strong>YAYYYYY!! YOU'RE 20 NOW!! 🥳💗</strong><p>Make the biggest wish, Rioooo!</p></div>
+    <div class="scroll-note">THERE'S MORE WAITING BELOW</div><span class="down">↓</span>
+  </section>
+
+  <section class="section-two" id="unc">
+    <div class="section-card">
+      <span class="pill">A VERY IMPORTANT ANNOUNCEMENT</span>
+      <div class="unc">Your Unc!! got his Auntt! todayy lesgoooo.💗</div>
+      <p class="sub">And obviously, the auntt deserves the cutest little celebration.</p>
+      <div class="gallery">
+        <figure><img src="assets/us-1.webp" alt="A favourite picture of us together"><figcaption>Us being us 💗</figcaption></figure>
+        <figure><img src="assets/us-2.webp" alt="Another favourite picture of us together"><figcaption>My favourite people: us 🥹</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="message">
+    <div class="section-card">
+      <span class="envelope">💌</span>
+      <span class="pill">A SMALL REQUEST FROM YOUR UNC</span>
+      <p class="miss">I miss you so much bb, please send all of your photos in normal for my survival 😭😭 aslo comebackk fastttt</p>
+      <p style="font-size:13px;margin-bottom:0">That is all. Thank you for your cooperation. 🥺</p>
+    </div>
+  </section>
+
+  <section id="gift">
+    <div class="section-card">
+      <span class="gift">🎁</span>
+      <h2>Waittt… one more thing!</h2>
+      <p class="sub">You didn't think I was going to let you leave without one last surprise, did you?</p>
+      <button class="gift-button" id="giftButton">OPEN YOUR LITTLE SURPRISE ✨</button>
+      <p class="gift-note" id="giftNote">Psst… scroll all the way down, birthday girl. There's something that belongs to both of us. 💗</p>
+    </div>
+  </section>
+
+  <section class="final-portal">
+    <div class="eyebrow">one last little button</div>
+    <h2>And now… us? 🥹</h2>
+    <p class="sub">There's another celebration waiting on the other side.</p>
+    <button class="final-link" id="anniversaryButton">CLICK HERE, RIOOO 💞 <span>→</span></button>
+  </section>
+  <footer>Made with lots and lots of love, just for Rioooo. 💗</footer>
+</main>
+
+<div id="anniversary">
+  <div class="anniv-inner">
+    <div class="eyebrow">10 months of us · and counting</div>
+    <h1 class="anniv-title">HAPPY 10 MONTHS<br>TOGETHER!! ❤️</h1>
+    <p class="anniv-sub">Ten months of memories, madness, laughter, missing you and choosing you. Here's to all the little moments still waiting for us.</p>
+    <div class="dance-floor">
+      <span class="dance-heart h1">💗</span><span class="dance-heart h2">✨</span><span class="dance-heart h3">💕</span>
+      <div class="dancer left">
+        <img src="assets/you.webp" alt="You dancing"><div class="stick-body"></div><div class="arm one"></div><div class="arm two"></div><div class="leg one"></div><div class="leg two"></div>
+      </div>
+      <div class="dancer right">
+        <img src="assets/rio.webp" alt="Rio dancing"><div class="stick-body"></div><div class="arm one"></div><div class="arm two"></div><div class="leg one"></div><div class="leg two"></div>
+      </div>
+    </div>
+    <div class="anniv-message">Me + You = my favourite little team. 🥹<br><small>10 months down… so many more memories to go. 💘</small></div>
+    <button class="back" id="backButton">↶ REVISIT YOUR BIRTHDAY PAGE</button>
+  </div>
+</div>
+
+<script>
+const cakeStage=document.getElementById('cakeStage');
+let cut=false;
+function cutCake(){
+  if(cut)return;cut=true;cakeStage.classList.add('cut');
+  document.getElementById('cakeHint').textContent='WISH GRANTED!! 💗';
+  document.getElementById('birthdayReveal').classList.add('show');
+  confetti(115);
+}
+cakeStage.addEventListener('click',cutCake);
+cakeStage.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();cutCake()}});
+function confetti(amount=70){
+  const colors=['#ff5e9c','#ffd166','#ffffff','#b68cff','#ff9fba','#f47c9f'];
+  for(let i=0;i<amount;i++){
+    const el=document.createElement('i');el.className='confetti';
+    el.style.left=Math.random()*100+'vw';el.style.background=colors[Math.floor(Math.random()*colors.length)];
+    el.style.animationDuration=(2.4+Math.random()*2.2)+'s';el.style.animationDelay=(Math.random()*.65)+'s';
+    el.style.transform=`rotate(${Math.random()*360}deg)`;document.body.appendChild(el);
+    setTimeout(()=>el.remove(),5500);
+  }
+}
+function floatingHearts(){
+  const el=document.createElement('span');el.className='heart';el.textContent=['💗','💕','✨','💖'][Math.floor(Math.random()*4)];
+  el.style.left=Math.random()*95+'vw';el.style.fontSize=(14+Math.random()*17)+'px';document.body.appendChild(el);setTimeout(()=>el.remove(),3200);
+}
+setInterval(floatingHearts,1700);
+document.getElementById('giftButton').addEventListener('click',()=>{
+  document.getElementById('giftNote').classList.add('show');
+  document.getElementById('giftButton').textContent='SURPRISE UNLOCKED 💗';
+  confetti(35);
+});
+document.getElementById('anniversaryButton').addEventListener('click',()=>{
+  document.getElementById('birthdayPage').style.display='none';
+  document.getElementById('anniversary').classList.add('active');
+  window.scrollTo({top:0,behavior:'instant'});confetti(130);
+});
+document.getElementById('backButton').addEventListener('click',()=>{
+  document.getElementById('anniversary').classList.remove('active');
+  document.getElementById('birthdayPage').style.display='block';
+  window.scrollTo({top:0,behavior:'smooth'});
+});
+</script>
+</body>
+</html>
